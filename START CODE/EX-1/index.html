@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity Cards</title>
+  <style>
+    body {
+      background-color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: 600px;
+      padding: 100px;
+      box-sizing: border-box;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .card:last-child {
+      margin-bottom: 0;
+    }
+
+    .button {
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+
+    .button:hover {
+      opacity: 1;
+    }
+
+    .green {
+      background-color: #008b8b;
+    }
+
+    .orange {
+      background-color: #f39c12;
+    }
+
+    .purple {
+      background-color: #800080;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <p>Keep track of daily activities can boost productivity and, thus, reduce anxiety.</p>
+      <button class="button green">Read more &gt;&gt;</button>
+    </div>
+
+    <div class="card">
+      <p>Have a roadmap, reducing distractions, overwhelm or stress.</p>
+      <button class="button orange">Read more &gt;&gt;</button>
+    </div>
+
+    <div class="card">
+      <p>Write a to-do list to give you significant control over how your day will look.</p>
+      <button class="button purple">Read more &gt;&gt;</button>
+    </div>
+  </div>
+</body>
+</html>
